@@ -1,0 +1,6 @@
+{
+  "name": "The Lord's Gym Sachin",
+  "description": "Official showcase website for The Lord's Gym in Sachin, Surat, featuring premium equipment, expert trainers, and elite workout experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
